@@ -1,0 +1,127 @@
+@charset "utf-8";
+body  {
+	font: normal 76% "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "Trebuchet MS", Verdana, sans-serif;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	color: #574210;
+	background-color: #DFC78D;
+}
+#wrapper {
+	width: 760px;
+	margin: 0 auto;
+	text-align: left;
+	border: 1px solid #FFFFFF;
+	background-color: #DFC78D;
+}
+#header {
+	margin-top: 2px;
+	height: 153px;
+	background-image: url(images/logo_header.gif);
+}
+#nav {
+	height: 25px;
+	padding-bottom: 7px;
+	float: none;
+	width: 760px;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	border-bottom-color: #DEC78D;
+}
+#nav2 {
+	height: 25px;
+	padding-bottom: 5px;
+	float: none;
+	width: 760px;
+	clear: both;
+	border-top-width: 2px;
+	border-top-style: solid;
+	border-top-color: #DEC78D;
+	margin-top: 2px;
+}
+
+td img {display: block;}
+a {
+	color: #DFC78D;
+	text-decoration: none;
+	font-weight: bolder;
+}
+a:hover {
+	background-color: #9B372B;
+	font-weight: bolder;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #FFF8AA;
+}
+#content {
+	margin-top: 0px;
+	padding-top: 0px;
+}
+#leftColumn {
+	float: left;
+	width: 365px;
+	margin-left: 4px;
+}
+#leftColumn_subnav {
+	float: left;
+	width: 250px;
+	margin-left: 4px;
+}
+#rightColumn {
+	float: right;
+	width: 365px;
+	margin-right: 4px;
+}
+#rightColumn_subnav {
+	float: right;
+	width: 500px;
+	margin-right: 4px;
+}
+
+#footer {
+	clear: both;
+	margin-top: 1em;
+	margin-bottom: 1em;
+	text-align: right;
+	margin-right: 4px;
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 42px;
+}
+h1 {
+	color: #9B372B;
+	padding-bottom: 3px;
+	font-family: "Book Antiqua", "Baskerville Old Face";
+	font-size: 1.9em;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	border-bottom-color: #FFF8AA;
+}
+h2 {
+	margin-top: 1.75em;
+	margin-bottom: 0.75em;
+	padding-bottom: 2px;
+	color: #9B372B;
+	font-size: 1.3em;
+}
+p {
+	line-height: 1.5;
+	color: #000000;
+}
+.clearfix:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}
+.clearfix {
+	zoom: 1;
+}
+.more { text-align: right; }
+.navbar {
+	text-align: center;
+	font-family: "Book Antiqua", "Baskerville Old Face";
+	color: #DEC78D;
+	background-color: #9B372B;
+}
